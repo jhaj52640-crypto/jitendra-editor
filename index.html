@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editing With Jeetu — Jitendra Kumar | Video Editor &amp; Visual Storyteller</title>
+  <meta name="description" content="Cinematic video editing portfolio of Jitendra Kumar (@Jitendra_editor_2007) — event promos, campus films, VFX composites, lyric storytelling, and beat-synced color-graded reels from Agra, India." />
+  <meta property="og:title" content="Editing With Jeetu — Video Editor Portfolio" />
+  <meta property="og:description" content="Beat-synced reels, event promos, campus films, cosmic VFX, and atmospheric color grades by Jitendra Kumar." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#050505" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a href="#work" class="skip-link">Skip to selected cuts</a>
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Slate Clap Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="slate-stripes"></div>
+      <div class="preloader-meta">
+        <span>PROD. EDITING WITH JEETU</span>
+        <span>24FPS · H.264</span>
+      </div>
+      <div class="preloader-count" id="preloaderCount">00</div>
+      <div class="preloader-bar"><span id="preloaderBar"></span></div>
+      <div class="preloader-tag">Agra, India &bull; Screening Room</div>
+    </div>
+  </div>
+
+  <!-- Custom Magnetic Reticle Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true">
+    <span class="cursor-label" id="cursorLabel">WATCH</span>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="nav" id="navbar">
+    <a href="#top" class="brand" data-cursor="HOME">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span>Editing With Jeetu</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#work" data-cursor="CUTS">Selected Cuts</a>
+      <a href="#grade" data-cursor="GRADE">Color Lab</a>
+      <a href="#craft" data-cursor="CRAFT">Capabilities</a>
+      <a href="#about" data-cursor="BIO">About</a>
+    </nav>
+
+    <div class="nav-actions">
+      <span class="nav-status">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Open for bookings
+      </span>
+      <a href="#contact" class="btn btn-primary btn-sm" data-cursor="BOOK">Book a Cut</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#work">Selected Cuts</a>
+    <a href="#grade">Color Lab</a>
+    <a href="#craft">Capabilities</a>
+    <a href="#about">About</a>
+    <a href="#contact">Book a Cut</a>
+  </div>
+
+  <main id="top">
+    <!-- ==================== HERO SCREENING ROOM ==================== -->
+    <section class="hero" data-section="01 // SHOWREEL">
+      <div class="hero-backdrop" aria-hidden="true">
+        <video class="hero-ambient-video is-active" data-hero-bg="0" src="event%202.mp4" muted loop playsinline preload="auto"></video>
+        <video class="hero-ambient-video" data-hero-bg="1" src="Cinematic.mp4" muted loop playsinline preload="metadata"></video>
+        <video class="hero-ambient-video" data-hero-bg="2" src="event%204.mp4" muted loop playsinline preload="metadata"></video>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="viewfinder" aria-hidden="true">
+        <span class="vf-corner vf-tl"></span>
+        <span class="vf-corner vf-tr"></span>
+        <span class="vf-corner vf-bl"></span>
+        <span class="vf-corner vf-br"></span>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">
+            <span class="brand-dot" aria-hidden="true"></span>
+            <strong>Jitendra Kumar</strong>
+            <span>&middot;</span>
+            <span>@Jitendra_editor_2007</span>
+            <span>&middot;</span>
+            <span>Agra, IN</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="line"><span>Frames</span></span>
+            <span class="line"><span><em>that hit</em> <span class="outline">Hard</span></span></span>
+            <span class="line"><span>Cut to feel.</span></span>
+          </h1>
+
+          <p class="hero-sub">
+            High-retention video editor crafting <strong>event hype promos</strong>,
+            <strong>golden-hour brand films</strong>, <strong>cosmic VFX sequences</strong>,
+            and <strong>beat-synced reels</strong> engineered to stop the scroll and stay in memory.
+          </p>
+
+          <div class="hero-ctas">
+            <button class="btn btn-primary" id="watchShowreelBtn" type="button" data-cursor="PLAY">
+              <span class="hero-play-icon" aria-hidden="true">
+                <svg width="10" height="10" viewBox="0 0 12 12" fill="currentColor"><path d="M2.5 1.5L10.5 6L2.5 10.5V1.5Z"/></svg>
+              </span>
+              Watch Screening Reel
+            </button>
+            <a href="#work" class="btn btn-ghost" data-cursor="EXPLORE">Explore 9 Cuts</a>
+          </div>
+
+          <div class="hero-meta-row">
+            <div class="hero-stat">
+              <span class="num">09</span>
+              <span class="lbl">Curated H.264 Cuts</span>
+            </div>
+            <div class="hero-stat">
+              <span class="num">1080p</span>
+              <span class="lbl">9:16 &amp; 16:9 Masters</span>
+            </div>
+            <div class="hero-stat">
+              <span class="num">Beat-Lock</span>
+              <span class="lbl">Retention-First Pacing</span>
+            </div>
+            <div class="hero-stat">
+              <span class="num">3D + VFX</span>
+              <span class="lbl">Blender &amp; Compositing</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Switching Vertical Monitor -->
+        <aside class="hero-monitor" aria-label="Featured reel preview">
+          <div class="monitor-frame" id="heroMonitorFrame" data-cursor="WATCH">
+            <video class="monitor-video is-active" data-hero-vid="0" src="event%202.mp4" muted loop playsinline autoplay preload="auto"></video>
+            <video class="monitor-video" data-hero-vid="1" src="Cinematic.mp4" muted loop playsinline preload="metadata"></video>
+            <video class="monitor-video" data-hero-vid="2" src="event%204.mp4" muted loop playsinline preload="metadata"></video>
+            <div class="monitor-scrim" aria-hidden="true"></div>
+
+            <div class="monitor-hud-top">
+              <span class="hud-pill"><span class="brand-dot" aria-hidden="true"></span> Preview</span>
+              <span class="hud-pill" id="heroMonitorTC">00:27 &middot; 9:16</span>
+            </div>
+
+            <div class="monitor-hud-bottom">
+              <div class="monitor-caption">
+                <small id="heroMonitorCat">Events &amp; Promos</small>
+                <strong id="heroMonitorTitle">BOG Beats — Festival Recap</strong>
+              </div>
+              <button class="monitor-play-btn" id="heroMonitorPlay" type="button" aria-label="Play featured reel with sound" data-cursor="SOUND">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="monitor-switcher" role="tablist" aria-label="Switch hero reel preview">
+            <button class="monitor-tab is-active" role="tab" aria-selected="true" data-hero-tab="0" type="button">
+              <span class="idx">01</span>
+              <span class="name">BOG Beats</span>
+              <span class="progress"><i></i></span>
+            </button>
+            <button class="monitor-tab" role="tab" aria-selected="false" data-hero-tab="1" type="button">
+              <span class="idx">02</span>
+              <span class="name">SUA &times; Sajan</span>
+              <span class="progress"><i></i></span>
+            </button>
+            <button class="monitor-tab" role="tab" aria-selected="false" data-hero-tab="2" type="button">
+              <span class="idx">03</span>
+              <span class="name">Cold Spark</span>
+              <span class="progress"><i></i></span>
+            </button>
+          </div>
+        </aside>
+      </div>
+
+      <div class="hero-footer-bar">
+        <span>TC 00:00:00:00 &mdash; REC.709 / H.264 MASTER</span>
+        <a href="#work" class="scroll-cue">
+          <span>Scroll Timeline</span>
+          <span class="scroll-line" aria-hidden="true"></span>
+        </a>
+        <span>&copy; 2026 Jitendra Kumar</span>
+      </div>
+    </section>
+
+    <!-- ==================== KINETIC MARQUEE ==================== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">Beat-Synced Cuts <span class="marquee-sep">&#10038;</span></span>
+        <span class="marquee-item outline">Color Grading <span class="marquee-sep">&#10038;</span></span>
+        <span class="marquee-item">Event Hype Promos <span class="marquee-sep">&#10038;</span></span>
+        <span class="marquee-item outline">Kinetic Typography <span class="marquee-sep">&#10038;</span></span>
+        <span class="marquee-item">VFX Compositing <span class="marquee-sep">&#10038;</span></span>
+        <span class="marquee-item outline">Sound Design <span class="marquee-sep">&#10038;</span></span>
+        <span class="marquee-item">Beat-Synced Cuts <span class="marquee-sep">&#10038;</span></span>
+        <span class="marquee-item outline">Color Grading <span class="marquee-sep">&#10038;</span></span>
+        <span class="marquee-item">Event Hype Promos <span class="marquee-sep">&#10038;</span></span>
+        <span class="marquee-item outline">Kinetic Typography <span class="marquee-sep">&#10038;</span></span>
+        <span class="marquee-item">VFX Compositing <span class="marquee-sep">&#10038;</span></span>
+        <span class="marquee-item outline">Sound Design <span class="marquee-sep">&#10038;</span></span>
+      </div>
+    </div>
+
+    <!-- ==================== SELECTED CUTS ==================== -->
+    <section class="section" id="work" data-section="02 // SELECTED CUTS">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Selected Cuts &middot; 2026</span>
+            <h2 class="section-title">The <em>Screening</em> Vault</h2>
+          </div>
+          <p class="section-desc">
+            Every cut below plays directly from the real edited master — hover any frame
+            to preview motion, or click to launch the fullscreen theater with full audio and
+            frame-by-frame controls.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal">
+          <div class="filter-pills" role="tablist" aria-label="Filter edits by category">
+            <button class="filter-btn is-active" data-filter="all" type="button" role="tab" aria-selected="true">All Cuts (09)</button>
+            <button class="filter-btn" data-filter="events" type="button" role="tab" aria-selected="false">Events &amp; Promos (04)</button>
+            <button class="filter-btn" data-filter="campus" type="button" role="tab" aria-selected="false">Campus &amp; Brand (02)</button>
+            <button class="filter-btn" data-filter="lyric" type="button" role="tab" aria-selected="false">Lyric &amp; Story (02)</button>
+            <button class="filter-btn" data-filter="vfx" type="button" role="tab" aria-selected="false">VFX &amp; Motion (01)</button>
+          </div>
+          <span class="filter-count" id="filterCount">Showing 09 / 09 cuts</span>
+        </div>
+
+        <!-- Featured Widescreen VFX Cut (injected / bound by app.js) -->
+        <article class="featured-wide reveal" id="featuredWide" data-category="vfx" data-index="0" tabindex="0" role="button" aria-label="Open Vishvarupa Cosmic VFX Cut in theater" data-cursor="WATCH">
+          <div class="featured-wide-media">
+            <video src="Random%203.mp4#t=2.5" data-src="Random%203.mp4" muted loop playsinline preload="metadata"></video>
+            <div class="reel-media-overlay" aria-hidden="true"></div>
+            <div class="reel-top-hud">
+              <span class="reel-badge is-hot">&#9733; Featured Widescreen &middot; 16:9</span>
+              <span class="reel-badge">1920 &times; 1080</span>
+            </div>
+            <div class="reel-play-center" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.5L20 12L6 19.5V4.5Z"/></svg>
+            </div>
+            <span class="reel-preview-status"><i></i><span>Hover Preview</span></span>
+            <span class="reel-timecode">00:00:12:00</span>
+          </div>
+          <div class="featured-wide-info">
+            <div>
+              <div class="reel-meta-line" style="margin-bottom: 12px;">
+                <span>Cut 01 // VFX &amp; Motion</span>
+                <span>16:9 Cinema</span>
+              </div>
+              <h3 class="reel-title">Vishvarupa — Cosmic VFX Cut</h3>
+              <p class="reel-desc" style="margin-top: 12px;">
+                Deep-space galaxy compositing fused with mythological silhouette storytelling —
+                layered starfield motion overlays, radiant solar halo glow, and glowing eye VFX
+                framed in widescreen 1080p letterbox.
+              </p>
+              <div class="reel-tags" style="margin-top: 16px;">
+                <span class="tag">Compositing</span>
+                <span class="tag">Galaxy Overlay</span>
+                <span class="tag">Glow VFX</span>
+                <span class="tag">1920&times;1080</span>
+              </div>
+            </div>
+            <div class="featured-wide-meta">
+              <span>Role: VFX &amp; Editor</span>
+              <span>Duration: 12s</span>
+              <span>Codec: H.264</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8 Vertical Poster Reels (4x2 desktop grid) -->
+        <div class="work-grid" id="workGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== COLOR GRADE LAB ==================== -->
+    <section class="section" id="grade" data-section="03 // COLOR LAB">
+      <div class="container">
+        <div class="grade-lab-grid">
+          <div class="reveal">
+            <div class="compare-stage" id="compareStage" data-cursor="DRAG">
+              <div class="compare-layer compare-after">
+                <video id="compareVideoAfter" src="Cinematic.mp4" muted loop playsinline autoplay preload="auto"></video>
+              </div>
+              <div class="compare-layer compare-before" id="compareBeforeLayer">
+                <video id="compareVideoBefore" src="Cinematic.mp4" muted loop playsinline autoplay preload="auto"></video>
+              </div>
+              <span class="compare-label left">Flat Log Preview</span>
+              <span class="compare-label right">Final Export</span>
+              <div class="compare-divider" id="compareDivider" aria-hidden="true">
+                <div class="compare-handle">&harr;</div>
+              </div>
+              <input class="compare-range" id="compareRange" type="range" min="0" max="100" value="50" aria-label="Drag to compare flat log preview versus final graded export" />
+            </div>
+          </div>
+
+          <div class="grade-controls reveal">
+            <div>
+              <span class="eyebrow">Color Grading Lab</span>
+              <h2 class="section-title">Mood is <em>built</em> in the shadows</h2>
+            </div>
+
+            <p class="section-desc" style="max-width: 52ch;">
+              Drag the curtain left or right to inspect how contrast curves, skin-tone separation,
+              and targeted warm/cool palettes transform raw footage into a cohesive theatrical frame.
+            </p>
+
+            <div class="grade-clip-tabs" role="tablist" aria-label="Choose clip for grade comparison">
+              <button class="filter-btn is-active" type="button" data-grade-src="Cinematic.mp4" data-grade-look="Golden Film" data-grade-temp="Warm +14" data-grade-contrast="S-Curve">
+                SUA &times; Sajan (Campus)
+              </button>
+              <button class="filter-btn" type="button" data-grade-src="event%202.mp4" data-grade-look="Stage Neon" data-grade-temp="Magenta / Teal" data-grade-contrast="Deep Blacks">
+                BOG Beats (Festival)
+              </button>
+            </div>
+
+            <div class="grade-scopes">
+              <div class="scope-card">
+                <span class="lbl">Look Profile</span>
+                <span class="val" id="gradeLook">Golden Film</span>
+              </div>
+              <div class="scope-card">
+                <span class="lbl">Palette Bias</span>
+                <span class="val" id="gradeTemp">Warm +14</span>
+              </div>
+              <div class="scope-card">
+                <span class="lbl">Curve Shape</span>
+                <span class="val" id="gradeContrast">S-Curve</span>
+              </div>
+            </div>
+
+            <p class="scope-note">
+              Transparency note: The <strong>right side</strong> is the real untouched exported video from the
+              portfolio; the <strong>left side</strong> applies a flat desaturated log-style filter directly in
+              your browser so you can scrub the live tonal separation without leaving the page.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CRAFT & CAPABILITIES ==================== -->
+    <section class="section" id="craft" data-section="04 // CAPABILITIES">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Editing Craft</span>
+            <h2 class="section-title">What goes into <em>every</em> cut</h2>
+          </div>
+          <p class="section-desc">
+            From raw camera cards and phone clips to scroll-stopping 9:16 reels and widescreen
+            drops — built for brands, college fests, creators, and musicians.
+          </p>
+        </div>
+
+        <div class="craft-grid reveal">
+          <article class="craft-card">
+            <span class="craft-num">01 // RHYTHM</span>
+            <h3>Beat-Locked Pacing</h3>
+            <p>Frame-accurate cuts engineered around audio transients, bass drops, and retention hooks inside the opening 1.5 seconds.</p>
+            <span class="craft-tag">Reels &bull; Shorts &bull; Teasers</span>
+          </article>
+
+          <article class="craft-card">
+            <span class="craft-num">02 // LOOK</span>
+            <h3>Cinematic Color Grading</h3>
+            <p>Warm golden-hour film emulation, moody night halation, teal-orange separation, and clean festival skin-tone balancing.</p>
+            <span class="craft-tag">Look Dev &bull; Contrast Curves</span>
+          </article>
+
+          <article class="craft-card">
+            <span class="craft-num">03 // HYPE</span>
+            <h3>Event Recaps &amp; Promos</h3>
+            <p>Multi-angle split screens, poster-slap reveals, viewfinder overlays, and high-energy countdown trailers that sell out rooms.</p>
+            <span class="craft-tag">Fests &bull; Concerts &bull; Launches</span>
+          </article>
+
+          <article class="craft-card">
+            <span class="craft-num">04 // TYPE</span>
+            <h3>Kinetic Typography</h3>
+            <p>Expressive Hindi &amp; English lyric storytelling, brushed chrome titles, and rhythm-driven captions built into the frame.</p>
+            <span class="craft-tag">Storytelling &bull; Lyrics &bull; Titles</span>
+          </article>
+
+          <article class="craft-card">
+            <span class="craft-num">05 // FX</span>
+            <h3>VFX &amp; 3D Visuals</h3>
+            <p>Cosmic compositing, zoom-blur whip transitions, analog film burns, plus original Blender 3D meshes and custom aura shaders.</p>
+            <span class="craft-tag">Blender &bull; Overlays &bull; Shaders</span>
+          </article>
+
+          <article class="craft-card">
+            <span class="craft-num">06 // SOUND</span>
+            <h3>Sound Design &amp; Flow</h3>
+            <p>Layered risers, camera shutters, whooshes, impact hits, and clean beat-drops that make visuals hit twice as hard on headphones.</p>
+            <span class="craft-tag">SFX Layering &bull; Transitions</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT & CREDENTIALS ==================== -->
+    <section class="section" id="about" data-section="05 // ABOUT">
+      <div class="container">
+        <div class="about-grid">
+          <div class="reveal">
+            <span class="eyebrow">Behind the Timeline</span>
+            <h2 class="about-manifesto">
+              I'm Jitendra Kumar — an editor &amp; visual creator turning raw moments into
+              <em>unforgettable</em> motion.
+            </h2>
+            <p class="about-copy">
+              Based in Agra, India and publishing under <strong>@Jitendra_editor_2007</strong>, I blend
+              instinctive pacing, analog film textures, and audio-driven transitions with a
+              computer-science mind (B.Tech CSE — AI &amp; ML at Sharda University Agra). Whether it's a
+              high-voltage festival teaser, a golden-hour campus film, a cosmic VFX cut, or a quiet
+              midnight lyric reel, every frame earns its second on screen.
+            </p>
+            <div class="tool-stack" aria-label="Core creative toolkit">
+              <span class="tool-chip accent">CapCut (PC &amp; Mobile)</span>
+              <span class="tool-chip accent">Color Grading</span>
+              <span class="tool-chip accent">Beat-Sync &amp; SFX</span>
+              <span class="tool-chip">Blender 3D &amp; Aura Shaders</span>
+              <span class="tool-chip">Visual Effects</span>
+              <span class="tool-chip">Adobe Express</span>
+              <span class="tool-chip">Canva</span>
+              <span class="tool-chip">HTML5 / CSS3 / JS</span>
+              <span class="tool-chip">Python</span>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <span class="eyebrow">Highlights &amp; Recognition</span>
+            <div class="credentials-list">
+              <div class="cred-row">
+                <span class="cred-year">2026</span>
+                <div>
+                  <h4>Gen Z Fest Creator-Thon Finalist</h4>
+                  <p>Finalist at the Creator-Thon &amp; AI Ideation Challenge, Paras Pearl Mall, Agra.</p>
+                </div>
+              </div>
+              <div class="cred-row">
+                <span class="cred-year">2026</span>
+                <div>
+                  <h4>Hexwartz National-Level Hackathon</h4>
+                  <p>24-hour on-site build marathon hosted by ASET, Sharda University Agra.</p>
+                </div>
+              </div>
+              <div class="cred-row">
+                <span class="cred-year">2026&ndash;30</span>
+                <div>
+                  <h4>Sharda University &mdash; ASET, Agra</h4>
+                  <p>B.Tech in Computer Science &amp; Engineering (AI &amp; ML).</p>
+                </div>
+              </div>
+              <div class="cred-row">
+                <span class="cred-year">ONGOING</span>
+                <div>
+                  <h4>@Jitendra_editor_2007 Reel &amp; 3D Portfolio</h4>
+                  <p>Short-form cinema reels, event promos, custom Blender character meshes, and posters.</p>
+                </div>
+              </div>
+              <div class="cred-row">
+                <span class="cred-year">2023&ndash;24</span>
+                <div>
+                  <h4>District-Level Basketball Player</h4>
+                  <p>Sansad Khel Spardha (Agra) &amp; 14th Inter-School Fiesta (APSA) — team grit &amp; discipline.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT / BOOKING ==================== -->
+    <section class="contact-section" id="contact" data-section="06 // BOOKING">
+      <div class="container">
+        <span class="eyebrow reveal">Available for Freelance &amp; Collabs</span>
+        <h2 class="contact-headline reveal">
+          Let's cut something<br /><em>unforgettable.</em>
+        </h2>
+
+        <div class="contact-grid">
+          <div class="inquiry-card reveal">
+            <label>01. What are we making?</label>
+            <div class="inquiry-chips" id="projectTypeChips">
+              <button type="button" class="inquiry-chip is-active" data-type="Event Promo / Teaser">Event Promo</button>
+              <button type="button" class="inquiry-chip" data-type="Reels / Shorts Pack">Reels Pack</button>
+              <button type="button" class="inquiry-chip" data-type="Campus / Brand Film">Brand Film</button>
+              <button type="button" class="inquiry-chip" data-type="Lyric / Story Edit">Lyric Edit</button>
+              <button type="button" class="inquiry-chip" data-type="VFX / Motion Graphics">VFX Cut</button>
+            </div>
+
+            <label for="briefInput">02. Quick project note (optional)</label>
+            <input class="inquiry-input" id="briefInput" type="text" placeholder="e.g. College fest teaser, 30s vertical reel, deadline next Friday..." />
+
+            <div class="inquiry-actions">
+              <button class="btn btn-primary" id="sendInquiryBtn" type="button" data-cursor="EMAIL">
+                Send Project Brief &rarr;
+              </button>
+              <button class="btn btn-ghost" id="copyEmailBtn" type="button" data-cursor="COPY">
+                Copy Email
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-links reveal">
+            <button class="email-display" id="emailDisplayBtn" type="button" data-cursor="COPY">
+              <span>jhaj52640@gmail.com</span>
+              <small>Copy &nearr;</small>
+            </button>
+
+            <div class="social-row">
+              <a class="social-pill" href="https://www.instagram.com/jitendra_editor_2007?fqnt=MW0yazM5OHMwdXBxOQ==" target="_blank" rel="noopener noreferrer" data-cursor="IG">
+                <span class="social-pill-top"><small>Instagram</small><span>&nearr;</span></span>
+                <strong>@Jitendra_editor_2007</strong>
+              </a>
+              <a class="social-pill" href="https://www.linkedin.com/in/jitendra-jha-486a0a2a2" target="_blank" rel="noopener noreferrer" data-cursor="IN">
+                <span class="social-pill-top"><small>LinkedIn</small><span>&nearr;</span></span>
+                <strong>Jitendra Jha</strong>
+              </a>
+              <a class="social-pill" href="https://github.com/jhaj52640-crypto" target="_blank" rel="noopener noreferrer" data-cursor="GH">
+                <span class="social-pill-top"><small>GitHub</small><span>&nearr;</span></span>
+                <strong>jhaj52640</strong>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footer-bottom">
+          <span>&copy; 2026 Jitendra Kumar &mdash; Editing With Jeetu</span>
+          <span>Agra, Uttar Pradesh, India</span>
+          <span>All footage edited &amp; curated from original masters</span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== LIVE NLE TIMELINE DOCK ==================== -->
+  <div class="nle-dock" aria-label="Scroll-linked editing timeline">
+    <div class="nle-tc">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span id="nleTimecode">00:00:00:00</span>
+    </div>
+
+    <div class="nle-tracks" id="nleTracks" title="Click anywhere on the timeline to jump">
+      <div class="nle-track-row v1">
+        <span class="nle-clip" style="flex:1.4"></span>
+        <span class="nle-clip" style="flex:2.1"></span>
+        <span class="nle-clip" style="flex:1.2"></span>
+        <span class="nle-clip" style="flex:1.1"></span>
+        <span class="nle-clip" style="flex:1.2"></span>
+        <span class="nle-clip" style="flex:1.1"></span>
+      </div>
+      <div class="nle-track-row a1">
+        <span class="nle-clip" style="flex:3.2"></span>
+        <span class="nle-clip" style="flex:1.8"></span>
+        <span class="nle-clip" style="flex:2.6"></span>
+        <span class="nle-clip" style="flex:1.4"></span>
+      </div>
+      <div class="nle-track-row fx">
+        <span class="nle-clip" style="flex:0.8; opacity:0.35"></span>
+        <span class="nle-clip" style="flex:2.4"></span>
+        <span class="nle-clip" style="flex:1.6"></span>
+        <span class="nle-clip" style="flex:0.9; opacity:0.35"></span>
+        <span class="nle-clip" style="flex:1.5"></span>
+      </div>
+      <div class="nle-playhead" id="nlePlayhead"></div>
+    </div>
+
+    <div class="nle-section-readout">
+      <strong id="nleSection">01 // SHOWREEL</strong>
+    </div>
+  </div>
+
+  <!-- ==================== FULLSCREEN CINEMA THEATER ==================== -->
+  <div class="theater" id="theater" role="dialog" aria-modal="true" aria-labelledby="theaterTitle" aria-hidden="true">
+    <div class="theater-top">
+      <div class="theater-title-bar">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span id="theaterCounter">01 / 09</span>
+        <span>&middot;</span>
+        <strong id="theaterTitle">Vishvarupa — Cosmic VFX Cut</strong>
+      </div>
+      <button class="theater-close" id="theaterClose" type="button" aria-label="Close theater">
+        Close <span>[Esc]</span>
+      </button>
+    </div>
+
+    <div class="theater-body">
+      <div class="theater-stage">
+        <video class="theater-video" id="theaterVideo" playsinline loop preload="metadata"></video>
+
+        <div class="theater-controls">
+          <button class="ctrl-btn is-accent" id="ctrlPlay" type="button" aria-label="Play or pause">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+          </button>
+          <span class="ctrl-time" id="ctrlCurrent">00:00</span>
+          <input class="ctrl-scrub" id="ctrlScrub" type="range" min="0" max="100" step="0.1" value="0" aria-label="Seek video" />
+          <span class="ctrl-time" id="ctrlDuration">00:00</span>
+          <button class="ctrl-btn" id="ctrlMute" type="button" aria-label="Toggle mute">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
+          </button>
+          <button class="ctrl-speed" id="ctrlSpeed" type="button" aria-label="Change playback speed">1x</button>
+          <button class="ctrl-btn" id="ctrlFullscreen" type="button" aria-label="Fullscreen">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path></svg>
+          </button>
+        </div>
+      </div>
+
+      <aside class="theater-info">
+        <div>
+          <span class="eyebrow" id="theaterCat">VFX &amp; Motion</span>
+          <h3 id="theaterHeading">Vishvarupa — Cosmic VFX Cut</h3>
+        </div>
+
+        <p id="theaterDesc"></p>
+
+        <div class="spec-table">
+          <div class="spec-cell"><small>Format</small><strong id="specFormat">16:9</strong></div>
+          <div class="spec-cell"><small>Resolution</small><strong id="specRes">1920&times;1080</strong></div>
+          <div class="spec-cell"><small>Duration</small><strong id="specDur">12s</strong></div>
+          <div class="spec-cell"><small>Codec</small><strong>H.264 / AAC</strong></div>
+        </div>
+
+        <div>
+          <span class="eyebrow" style="margin-bottom: 10px;">Techniques</span>
+          <div class="reel-tags" id="theaterTags"></div>
+        </div>
+
+        <div class="theater-nav">
+          <button class="btn btn-ghost btn-sm" id="theaterPrev" type="button">&larr; Prev Cut</button>
+          <button class="btn btn-primary btn-sm" id="theaterNext" type="button">Next Cut &rarr;</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
